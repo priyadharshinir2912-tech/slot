@@ -33,7 +33,8 @@ Execute the program using runserver command.
 <title>Google <div class="Timetable"></div></title>
     <body> 
      <center> 
-     <img src="/logo.png" height="150" width="800">
+     <img src="<img width="2141" height="431" alt="sec-logo-01as" src="https://github.com/user-attachments/assets/930a9d2f-74a2-4512-9f59-3f973914786b" />
+" height="150" width="800">
      </center>
       <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3>
         <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
@@ -132,7 +133,8 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT
-<img width="977" height="797" alt="Screenshot 2026-12-02 205017" src="https://github.com/user-attachments/assets/fb683cf9-a42b-44c8-82ac-e3889069d152" />
+<img width="977" height="993" alt="image" src="https://github.com/user-attachments/assets/405f5dfd-551e-4ca1-a56c-ef15efd3d22f" />
+
 
 
 ## RESULT
